@@ -10,7 +10,7 @@ Seeded from the [Notion brief](https://app.notion.com/p/436cc5f72fe281b39957f680
 
 ## Purpose
 
-Stream live video from four cameras on each rocket to the ground during flight.
+Stream live video from one camera on each rocket to the ground during flight.
 Seán: "I think we absolutely need live video streaming in our IREC and EUROC
 rockets." As a nice-to-have it wouldn't happen, so it has an owner and is
 designed into the av-bay from the start.
@@ -20,9 +20,11 @@ designed into the av-bay from the start.
 - Hawkeye is designed into the av-bay from the start, not added later.
 - It runs on its own battery and never talks to core avionics (Burrito, Churro,
   the CATS Vega).
-- Four cameras (Jay): the recovery plate (Recovery's), the nose looking at the
-  canards, the RADAX joint looking out, the boattail looking down. No camera
+- Jay's camera positions: the recovery plate (Recovery's), the nose looking at
+  the canards, the RADAX joint looking out, the boattail looking down. No camera
   looks at the electronics.
+- Hawkeye streams one camera, not four (Seán, 14 Dec). The others are separate
+  from Hawkeye. Which position is Hawkeye's is still open.
 - Seán's concern: "the proximity of the high-power streaming antenna to the
   flight-critical GPS and Lora ones."
 - Alex asked whether it gets its own supply or comes through Churro. Arnav: the
@@ -32,7 +34,7 @@ None of these is a row in [decisions.md](decisions.md) yet.
 
 ## Must demonstrate
 
-- Live video on the ground from each camera, at the range of each flight.
+- Live video on the ground from its camera, at the range of each flight.
 - With Hawkeye transmitting at full power, no loss of GNSS fix and no extra
   LoRa or CATS packet loss, on the bench and in the integrated vehicle.
 - Off when not in use, and silent in the pit until allowed (IREC DTEG 4.3.4–4.3.7).
@@ -45,8 +47,8 @@ None of these is a row in [decisions.md](decisions.md) yet.
 | Core avionics (Burrito, Churro, CATS Vega) | No wire and no message. Shared space only: the av-bay and the RF window | Stated 13 Dec |
 | RF | A frequency plan shared with Ogma2: GNSS L1, Burrito's LoRa (868 MHz in Europe, 902–928 MHz in the US), the CATS Vega's 2.4 GHz link, Hawkeye | Open |
 | Access panel (Alex, Rory) | A switch for Hawkeye, and charging if it joins the EuRoC charging bus | Open |
-| Recovery | The recovery-plate camera: Hawkeye's, or Recovery's own | Open |
-| Structures (Jay) | Camera mounts, windows, cable runs across joints, mass and space | Open |
+| Other cameras | The vehicle's other cameras are separate from Hawkeye. If any of them transmit, they join the frequency plan | Open |
+| Structures (Jay) | The camera's mount and window, its lead to the hub, mass and space | Open |
 
 ## External rules
 
@@ -63,7 +65,7 @@ LV-0840–0910 (payloads); Appendix C (charging bus).
 ## Parts one person can own (rough, not decided yet)
 
 1. The link: band, transmitter, antennas, the ground receiver and display
-2. Cameras: positions, windows, switching and the harness across joints
+2. The camera: its position, window and lead to the hub
 3. Power: the pack, run time, the switch and charging
 4. Coexistence: the frequency plan and the bench test against GNSS, LoRa and CATS
 

@@ -24,7 +24,7 @@ Check each rule in the source document before relying on it. None of them was wr
 | ID | Question | Why it matters | Who settles |
 |---|---|---|---|
 | HK-01 | Who watches the video, and what for: a public stream, the team, the judges? | Sets the delay and picture quality we need | Jay, Seán |
-| HK-02 | Which part of the flight: pad, boost, apogee, descent, landing? | Sets run time, range and which cameras matter when | Richard, Jay |
+| HK-02 | Which part of the flight: pad, boost, apogee, descent, landing? | Sets run time, range and what the camera should see | Richard, Jay |
 | HK-03 | Does Hawkeye also record full quality on board, so the stream can be worse? | A recording survives a bad link, if the rocket is recovered | Richard |
 
 ### Video link and band
@@ -38,15 +38,15 @@ Check each rule in the source document before relying on it. None of them was wr
 | HK-08 | What is the worst-case range, from apogee and the ground station's distance? | Sets transmit power and antennas | Jay (apogee, ground station), Richard (sums) |
 | HK-09 | What is on the ground: antenna (fixed or tracking), receiver, display, and who runs it on the day? Is it part of the existing ground station? | The link has two ends | Richard, ground station owner |
 
-### Cameras and switching
+### The camera
 
 | ID | Question | Why it matters | Who settles |
 |---|---|---|---|
-| HK-10 | Four cameras, one link: one camera at a time, or combined? | Sets bandwidth and the hub | Richard |
-| HK-11 | Who picks the camera: a fixed timeline, events Hawkeye senses itself, or a command from the ground? | Hawkeye can't hear Burrito. A ground command adds a receiver on the rocket | Richard |
-| HK-12 | Is the recovery-plate camera Hawkeye's, or Recovery's own camera that Hawkeye streams? | Sets who designs and powers it | Jay, Recovery |
-| HK-13 | How does each camera lead cross a joint that separates (nose, recovery), and does any run past the tanks? | EuRoC LV-0500 wants cryo-rated (PTFE) insulation on safety-critical wiring near N₂O. LV-0480 and LV-0490 want slack and a tug test on connectors. Do they apply to Hawkeye? | Jay, Richard |
-| HK-14 | What does each camera look through, and what does it add to drag? | Stability and the airframe | Jay |
+| HK-10 | Hawkeye streams one camera (14 Dec). Which of Jay's positions is it: recovery plate, nose, RADAX joint or boattail? | Sets the lead, the window and what we see | Jay, Seán |
+| HK-11 | What are the other cameras, who owns them, and do any of them transmit? | A transmitting camera joins the frequency plan and the coexistence test | Jay |
+| HK-12 | Does anything on the rocket need to change what Hawkeye sends during flight? If so, how, given it can't hear Burrito? | A ground command adds a receiver on the rocket | Richard |
+| HK-13 | How does the camera lead reach the hub? Does it cross a joint that separates (nose, recovery), or run past the tanks? | EuRoC LV-0500 wants cryo-rated (PTFE) insulation on safety-critical wiring near N₂O. LV-0480 and LV-0490 want slack and a tug test on connectors. Do they apply to Hawkeye? | Jay, Richard |
+| HK-14 | What does the camera look through, and what does it add to drag? | Stability and the airframe | Jay |
 
 ### Power and run time
 
@@ -56,13 +56,13 @@ Check each rule in the source document before relying on it. None of them was wr
 | HK-16 | How long must it run? EuRoC LV-0320 asks for at least 6 h on the rail. Does that apply to Hawkeye, or can it stay off until late in the countdown? | Sets pack size and mass | Richard, Jay |
 | HK-17 | How is it switched on from outside the rocket? IREC DTEG 4.3.5: transmitters off when not in use. | Needs a switch, and space on the access panel | Richard, Alex and Rory |
 | HK-18 | How is the pack charged? EuRoC Appendix C wants one charging bus to every pack, payload packs included. Alex asked whether Hawkeye gets its own supply or comes through Churro. | Power through Churro may make Hawkeye a vehicle subsystem (HK-21) | Seán, Jay |
-| HK-19 | What does Hawkeye draw, transmitter and cameras together? | Sets the pack | Richard |
+| HK-19 | What does Hawkeye draw, transmitter and camera together? | Sets the pack | Richard |
 
 ### Mass and space
 
 | ID | Question | Why it matters | Who settles |
 |---|---|---|---|
-| HK-20 | What is the mass and space budget for each camera and for the hub, and which bay holds the hub (av-bay or payload bay)? | Seán said av-bay, Arnav said payload bay | Jay |
+| HK-20 | What is the mass and space budget for the camera and the hub, and which bay holds the hub (av-bay or payload bay)? | Seán said av-bay, Arnav said payload bay | Jay |
 
 ### Isolation from core avionics
 

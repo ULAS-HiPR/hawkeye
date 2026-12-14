@@ -35,3 +35,12 @@ Richard's first three steps are in the [Notion brief](https://app.notion.com/p/4
   must demonstrate, interfaces, external rules from Ogma2's rules sweep, the
   parts one person can own, and the open questions (as Open rows in
   `decisions.md` and as questions in the requirements).
+
+## 14 December 2026: one camera, not four
+
+- Seán: Hawkeye has one camera, not four; the others are different. The
+  13 December entry lists Jay's four camera positions; those stand, but only
+  one camera is Hawkeye's. Which one is open (HK-10).
+- Updated `current-system.md`, the camera questions (HK-10 to HK-14, HK-19,
+  HK-20) and the interfaces table to match. HK-10 to HK-12 now ask different
+  questions than they did at creation.
