@@ -23,8 +23,9 @@ designed into the av-bay from the start.
 - Jay's camera positions: the recovery plate (Recovery's), the nose looking at
   the canards, the RADAX joint looking out, the boattail looking down. No camera
   looks at the electronics.
-- Hawkeye streams one camera, not four (Seán, 14 Dec). The others are separate
-  from Hawkeye. Which position is Hawkeye's is still open.
+- Hawkeye streams one camera, not four (Seán, 14 Dec). The other three only
+  record; they don't transmit (Seán, 14 Dec). Which position is Hawkeye's is
+  still open.
 - Seán's concern: "the proximity of the high-power streaming antenna to the
   flight-critical GPS and Lora ones."
 - Alex asked whether it gets its own supply or comes through Churro. Arnav: the
@@ -47,7 +48,7 @@ None of these is a row in [decisions.md](decisions.md) yet.
 | Core avionics (Burrito, Churro, CATS Vega) | No wire and no message. Shared space only: the av-bay and the RF window | Stated 13 Dec |
 | RF | A frequency plan shared with Ogma2: GNSS L1, Burrito's LoRa (868 MHz in Europe, 902–928 MHz in the US), the CATS Vega's 2.4 GHz link, Hawkeye | Open |
 | Access panel (Alex, Rory) | A switch for Hawkeye, and charging if it joins the EuRoC charging bus | Open |
-| Other cameras | The vehicle's other cameras are separate from Hawkeye. If any of them transmit, they join the frequency plan | Open |
+| Other cameras | The other three cameras only record and are separate from Hawkeye. They don't transmit, so they stay out of the frequency plan | Stated 14 Dec |
 | Structures (Jay) | The camera's mount and window, its lead to the hub, mass and space | Open |
 
 ## External rules

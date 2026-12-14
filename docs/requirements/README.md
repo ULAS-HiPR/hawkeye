@@ -43,7 +43,7 @@ Check each rule in the source document before relying on it. None of them was wr
 | ID | Question | Why it matters | Who settles |
 |---|---|---|---|
 | HK-10 | Hawkeye streams one camera (14 Dec). Which of Jay's positions is it: recovery plate, nose, RADAX joint or boattail? | Sets the lead, the window and what we see | Jay, Seán |
-| HK-11 | What are the other cameras, who owns them, and do any of them transmit? | A transmitting camera joins the frequency plan and the coexistence test | Jay |
+| HK-11 | What are the other cameras, who owns them, and do any of them transmit? **Answered 14 Dec (Seán): the other three only record.** Who owns them is still open | A transmitting camera would join the frequency plan; these don't | Jay |
 | HK-12 | Does anything on the rocket need to change what Hawkeye sends during flight? If so, how, given it can't hear Burrito? | A ground command adds a receiver on the rocket | Richard |
 | HK-13 | How does the camera lead reach the hub? Does it cross a joint that separates (nose, recovery), or run past the tanks? | EuRoC LV-0500 wants cryo-rated (PTFE) insulation on safety-critical wiring near N₂O. LV-0480 and LV-0490 want slack and a tug test on connectors. Do they apply to Hawkeye? | Jay, Richard |
 | HK-14 | What does the camera look through, and what does it add to drag? | Stability and the airframe | Jay |

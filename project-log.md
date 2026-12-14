@@ -44,3 +44,9 @@ Richard's first three steps are in the [Notion brief](https://app.notion.com/p/4
 - Updated `current-system.md`, the camera questions (HK-10 to HK-14, HK-19,
   HK-20) and the interfaces table to match. HK-10 to HK-12 now ask different
   questions than they did at creation.
+
+## 14 December 2026: the other three cameras only record
+
+- Seán: the other three cameras only record. None of them transmits, so the
+  frequency plan covers Hawkeye's link alone among the cameras. HK-11 is
+  answered except for who owns them.
